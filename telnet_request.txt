@@ -1,0 +1,5 @@
+GET / HTTP/1.1
+Host: neverssl.com
+User-Agent: Telnet-HTTP-Test/1.0
+Connection: close
+
